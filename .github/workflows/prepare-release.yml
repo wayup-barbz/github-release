@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
      - uses: actions/github-script@v8
-        with:
+       with:
           script: |
             const { data: release } = await github.rest.repos.createRelease({
               ...context.repo,
